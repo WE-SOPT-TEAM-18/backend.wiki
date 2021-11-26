@@ -1,7 +1,7 @@
 # [GET] /api/content/:categoryNum
 
+####📌 <strong>content 고유 num</strong>
 ```
-📌 <strong>content 고유 num</strong> <br>
 1: '지금 뜨는 콘텐츠' <br>
 2: '로맨틱 TV 코미디' <br>
 3: '찜하신 내 아이디는 강남미인과 비슷한 콘텐츠' <br>
