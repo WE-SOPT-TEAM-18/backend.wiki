@@ -54,7 +54,7 @@
 			     },
 			     {
 				"contentId" : 26,
-				"title" : :왕의 남자",
+				"title" : : "왕의 남자",
 				"image" : "imageURL/왕의 남자",
 				"isLike" : false,
 			     },
