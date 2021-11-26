@@ -14,6 +14,7 @@
 
 `application/json`
 
+
 ## Request-Body
 | 변수명 | 타입 | 설명 |
 | :-----: | :-----: | :-----: |
