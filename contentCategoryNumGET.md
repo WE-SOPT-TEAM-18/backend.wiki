@@ -1,6 +1,6 @@
 # [GET] /api/content/:categoryNum
 
-
+```
 📌 <strong>content 고유 num</strong> <br>
 1: '지금 뜨는 콘텐츠' <br>
 2: '로맨틱 TV 코미디' <br>
@@ -8,7 +8,7 @@
 4: '외국 TV 프로그램, 수상작' <br>
 5: '한국 TV 프로그램, 수상작' <br>
 6: 'TV 드라마, 로맨스' <br>
-
+```
 
 ### Request-Header
 
