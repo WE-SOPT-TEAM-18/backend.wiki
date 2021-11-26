@@ -1,6 +1,6 @@
 # [GET] /api/content/:categoryNum
 
-#### 📌 content 고유 num
+📌 #### content 고유 num
 ```
 1: '지금 뜨는 콘텐츠' <br>
 2: '로맨틱 TV 코미디' <br>
