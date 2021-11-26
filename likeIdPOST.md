@@ -25,7 +25,7 @@
 {
 	"status": 200,
 	"success": true,
-	"message": "카테고리별 컨텐츠 조회 성공",
+	"message": "컨텐츠 좋아요 및 취소 성공",
 	"data": {
 			"contentId" : 3,
 			"title" : "백두산",
