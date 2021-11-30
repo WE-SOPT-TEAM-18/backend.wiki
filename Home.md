@@ -1,5 +1,5 @@
 ## API 명세서
-### 📌 Base URI : 
+### 📌 Base URI : https://asia-northeast3-cs-netflix.cloudfunctions.net/api
 
 | URI | 메서드 | 설명 | 담당 | 바로 가기 |
 | :-----: | :-----: | :-----: | :-----: | :-----: |
