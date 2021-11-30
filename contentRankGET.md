@@ -12,6 +12,7 @@
 | rank | int | 랭킹 순위(8위까지) |
 | image | String | 이미지 url |
 | isLiked | boolean | 좋아요 여부 |
+| rankImage | String | 해당 순위 숫자 이미지 |
 
 <br>
 
@@ -29,6 +30,7 @@
 			"image" : "imageURL/서울역",
 			"rank" : 1,
 			"isLike" : false,
+			"rankImage" : "imageURL/1",
 		},
 		{
 			"contentId" : 4,
@@ -36,6 +38,7 @@
 			"image" : "imageURL/센과 치히로의 행방불명",
 			"rank" : 2,
 			"isLike" : true,
+			"rankImage" : "imageURL/2",
 		},
 		{
 			"contentId" : 76,
@@ -43,6 +46,7 @@
 			"image" : "imageURL/UP",
 			"rank" : 3,
 			"isLike" : false,
+			"rankImage" : "imageURL/3",
 		},
 		{
 			"contentId" : 100,
@@ -50,6 +54,7 @@
 			"image" : "imageURL/극한 직업",
 			"rank" : 4,
 			"isLike" : false,
+			"rankImage" : "imageURL/4",
 		}
 		]
 }
